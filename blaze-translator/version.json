@@ -1,5 +1,5 @@
 {
-  "ios":     { "version": "1.0.8" },
+  "ios":     { "version": "1.0.9" },
   "android": { "version": "1.0.9" },
   "notes": {
     "vi": "Cải thiện độ ổn định và sửa lỗi.",
